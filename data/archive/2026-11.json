@@ -2,8 +2,8 @@
   "month": "2026-11",
   "since": "2026-11-01",
   "until": "2026-11-30",
-  "cutoff": "2026-11-27",
-  "fetched_at": "2026-11-27T16:43:34-05:00",
+  "cutoff": "2026-11-28",
+  "fetched_at": "2026-11-28T15:39:26-05:00",
   "page": {
     "id": "657698394862718",
     "name": "Ferre Experto Pacasmayo",
@@ -198,9 +198,47 @@
       "viewers": 3,
       "visits": 8,
       "follows": 0
+    },
+    {
+      "date": "2026-11-28",
+      "views": 173,
+      "viewers": 99,
+      "visits": 10,
+      "follows": 0
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "id": "657698394862718_1757371453059450",
+      "date": "2026-11-27",
+      "type": "Foto",
+      "caption": "¿Quieres organizar mejor tu ferretería, vender más y diferenciarte de la competencia? \n\nAcompáñanos en nuestra capacitación virtual Desarróllate con Ferrexperto junto a Luis Haro, fundador de la Clínica Ferretera. \n\n¡Además, tendremos sorteos para los participantes! 🎁\n\n📅 Lunes 07 de diciembre\n⏰ 7:00 p. m.\n\nRegístrate aquí: https://forms.gle/qVWkz7DpWAxLru5g7\n\n¡Sigue haciendo crecer tu negocio! 🚀",
+      "permalink": "https://www.facebook.com/1712999594163303/posts/1757371453059450",
+      "image": null,
+      "isVideo": false,
+      "metrics": {
+        "views": 339,
+        "viewers": 195,
+        "reach": null,
+        "interactions": 10,
+        "reactions": 9,
+        "comments": 0,
+        "shares": 1,
+        "totalClicks": 4,
+        "linkClicks": 1,
+        "otherClicks": 2,
+        "photoClicks": 1,
+        "secondsViewed": null,
+        "averageSecondsViewed": null,
+        "threeSecondViews": null,
+        "oneMinuteViews": null,
+        "threeSecondViewers": null,
+        "oneMinuteViewers": null,
+        "duration": null
+      },
+      "month": "2026-11"
+    }
+  ],
   "audience": {
     "cities": [],
     "countries": []
