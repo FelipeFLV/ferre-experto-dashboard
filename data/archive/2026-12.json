@@ -1,0 +1,33 @@
+{
+  "month": "2026-12",
+  "since": "2026-12-01",
+  "until": "2026-12-31",
+  "cutoff": "2026-12-02",
+  "fetched_at": "2026-12-02T06:26:49-05:00",
+  "page": {
+    "id": "657698394862718",
+    "name": "Ferre Experto Pacasmayo",
+    "followers": 2743
+  },
+  "daily": [
+    {
+      "date": "2026-12-01",
+      "views": 0,
+      "viewers": 0,
+      "visits": 0,
+      "follows": 0
+    },
+    {
+      "date": "2026-12-02",
+      "views": 32,
+      "viewers": 23,
+      "visits": 5,
+      "follows": 0
+    }
+  ],
+  "posts": [],
+  "audience": {
+    "cities": [],
+    "countries": []
+  }
+}
