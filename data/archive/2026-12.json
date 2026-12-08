@@ -2,12 +2,12 @@
   "month": "2026-12",
   "since": "2026-12-01",
   "until": "2026-12-31",
-  "cutoff": "2026-12-06",
-  "fetched_at": "2026-12-06T15:59:23-05:00",
+  "cutoff": "2026-12-07",
+  "fetched_at": "2026-12-07T21:41:12-05:00",
   "page": {
     "id": "657698394862718",
     "name": "Ferre Experto Pacasmayo",
-    "followers": 2743
+    "followers": 2763
   },
   "daily": [
     {
@@ -51,9 +51,47 @@
       "viewers": 8,
       "visits": 1,
       "follows": 0
+    },
+    {
+      "date": "2026-12-07",
+      "views": 5,
+      "viewers": 4,
+      "visits": 2,
+      "follows": 0
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "id": "657698394862718_1515145397197797",
+      "date": "2026-12-07",
+      "type": "Video",
+      "caption": "Desarróllate con Ferrexperto - Potencia tu ferretería: organiza, vende más y marca la diferencia",
+      "permalink": "https://www.facebook.com/1712999594163303/videos/1515145397197797",
+      "image": null,
+      "isVideo": true,
+      "metrics": {
+        "views": 316,
+        "viewers": null,
+        "reach": null,
+        "interactions": 794,
+        "reactions": 614,
+        "comments": 178,
+        "shares": 2,
+        "totalClicks": 63,
+        "linkClicks": 1,
+        "otherClicks": 62,
+        "photoClicks": null,
+        "secondsViewed": 192011,
+        "averageSecondsViewed": 467,
+        "threeSecondViews": 316,
+        "oneMinuteViews": null,
+        "threeSecondViewers": null,
+        "oneMinuteViewers": null,
+        "duration": null
+      },
+      "month": "2026-12"
+    }
+  ],
   "audience": {
     "cities": [],
     "countries": []
