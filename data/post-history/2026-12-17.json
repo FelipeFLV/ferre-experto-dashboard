@@ -1,10 +1,10 @@
 {
   "date": "2026-12-17",
-  "partial": true,
-  "fetched_at": "2026-12-17T06:18:09-05:00",
+  "partial": false,
+  "fetched_at": "2026-12-18T05:50:58-05:00",
   "posts": {
     "657698394862718_1515145397197797": {
-      "views": 426,
+      "views": 428,
       "viewers": null,
       "reach": null,
       "interactions": 801,
@@ -15,16 +15,16 @@
       "linkClicks": 2,
       "otherClicks": 80,
       "photoClicks": null,
-      "secondsViewed": 199327,
-      "averageSecondsViewed": 305,
-      "threeSecondViews": 426,
+      "secondsViewed": 199350,
+      "averageSecondsViewed": 303,
+      "threeSecondViews": 428,
       "oneMinuteViews": null,
       "threeSecondViewers": null,
       "oneMinuteViewers": null,
       "duration": null
     },
     "657698394862718_1757371453059450": {
-      "views": 1190,
+      "views": 1192,
       "viewers": 513,
       "reach": null,
       "interactions": 19,
@@ -44,13 +44,13 @@
       "duration": null
     },
     "657698394862718_1705230774940185": {
-      "views": 1847,
-      "viewers": 876,
+      "views": 1848,
+      "viewers": 878,
       "reach": null,
-      "interactions": 40,
+      "interactions": 41,
       "reactions": 32,
       "comments": 1,
-      "shares": 7,
+      "shares": 8,
       "totalClicks": 22,
       "linkClicks": 7,
       "otherClicks": 11,
@@ -64,7 +64,7 @@
       "duration": null
     },
     "657698394862718_1669592481837348": {
-      "views": 1591,
+      "views": 1592,
       "viewers": 642,
       "reach": null,
       "interactions": 44,
@@ -84,7 +84,7 @@
       "duration": null
     },
     "657698394862718_1668666988596564": {
-      "views": 1143,
+      "views": 1144,
       "viewers": 459,
       "reach": null,
       "interactions": 26,
@@ -104,8 +104,8 @@
       "duration": null
     },
     "657698394862718_1662832932513303": {
-      "views": 537,
-      "viewers": 263,
+      "views": 538,
+      "viewers": 264,
       "reach": null,
       "interactions": 4,
       "reactions": 4,
@@ -124,7 +124,7 @@
       "duration": null
     },
     "657698394862718_1661178066012123": {
-      "views": 925,
+      "views": 929,
       "viewers": null,
       "reach": null,
       "interactions": 23,
@@ -144,7 +144,7 @@
       "duration": null
     },
     "657698394862718_1656399976489932": {
-      "views": 643,
+      "views": 644,
       "viewers": 287,
       "reach": null,
       "interactions": 7,
@@ -164,7 +164,7 @@
       "duration": null
     },
     "657698394862718_1637334641729799": {
-      "views": 1540,
+      "views": 1541,
       "viewers": 744,
       "reach": null,
       "interactions": 62,
@@ -184,7 +184,7 @@
       "duration": null
     },
     "657698394862718_1607536524709611": {
-      "views": 622,
+      "views": 623,
       "viewers": 336,
       "reach": null,
       "interactions": 7,
@@ -204,7 +204,7 @@
       "duration": null
     },
     "657698394862718_1605035714959692": {
-      "views": 762,
+      "views": 763,
       "viewers": null,
       "reach": null,
       "interactions": 19,
@@ -224,8 +224,8 @@
       "duration": null
     },
     "657698394862718_1593385416124722": {
-      "views": 334,
-      "viewers": 171,
+      "views": 336,
+      "viewers": 172,
       "reach": null,
       "interactions": 1,
       "reactions": 1,
@@ -244,8 +244,8 @@
       "duration": null
     },
     "657698394862718_1588232029973394": {
-      "views": 1107,
-      "viewers": 520,
+      "views": 1108,
+      "viewers": 521,
       "reach": null,
       "interactions": 41,
       "reactions": 26,
@@ -264,8 +264,8 @@
       "duration": null
     },
     "657698394862718_1576825644447366": {
-      "views": 1383,
-      "viewers": 628,
+      "views": 1384,
+      "viewers": 630,
       "reach": null,
       "interactions": 30,
       "reactions": 27,
@@ -284,8 +284,8 @@
       "duration": null
     },
     "657698394862718_1557758796354051": {
-      "views": 551,
-      "viewers": 263,
+      "views": 552,
+      "viewers": 264,
       "reach": null,
       "interactions": 3,
       "reactions": 3,
@@ -304,8 +304,8 @@
       "duration": null
     },
     "657698394862718_1553727630090501": {
-      "views": 468,
-      "viewers": 235,
+      "views": 469,
+      "viewers": 236,
       "reach": null,
       "interactions": 1,
       "reactions": 1,
@@ -324,8 +324,8 @@
       "duration": null
     },
     "657698394862718_1545793930883871": {
-      "views": 1060,
-      "viewers": 665,
+      "views": 1061,
+      "viewers": 667,
       "reach": null,
       "interactions": 6,
       "reactions": 5,
@@ -344,8 +344,8 @@
       "duration": null
     },
     "657698394862718_1500717798724818": {
-      "views": 1456,
-      "viewers": 485,
+      "views": 1457,
+      "viewers": 486,
       "reach": null,
       "interactions": 8,
       "reactions": 8,
