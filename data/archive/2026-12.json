@@ -2,8 +2,8 @@
   "month": "2026-12",
   "since": "2026-12-01",
   "until": "2026-12-31",
-  "cutoff": "2026-12-19",
-  "fetched_at": "2026-12-19T12:24:02-05:00",
+  "cutoff": "2026-12-20",
+  "fetched_at": "2026-12-20T12:32:57-05:00",
   "page": {
     "id": "657698394862718",
     "name": "Ferre Experto Pacasmayo",
@@ -140,6 +140,13 @@
       "date": "2026-12-19",
       "views": 1,
       "viewers": 1,
+      "visits": 2,
+      "follows": 0
+    },
+    {
+      "date": "2026-12-20",
+      "views": 2,
+      "viewers": 2,
       "visits": 2,
       "follows": 0
     }
