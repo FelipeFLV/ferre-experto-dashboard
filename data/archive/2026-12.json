@@ -2,8 +2,8 @@
   "month": "2026-12",
   "since": "2026-12-01",
   "until": "2026-12-31",
-  "cutoff": "2026-12-23",
-  "fetched_at": "2026-12-23T14:23:47-05:00",
+  "cutoff": "2026-12-24",
+  "fetched_at": "2026-12-24T14:18:27-05:00",
   "page": {
     "id": "657698394862718",
     "name": "Ferre Experto Pacasmayo",
@@ -170,9 +170,46 @@
       "viewers": 5,
       "visits": 0,
       "follows": 0
+    },
+    {
+      "date": "2026-12-24",
+      "views": 20,
+      "viewers": 8,
+      "visits": 3,
+      "follows": 0
     }
   ],
   "posts": [
+    {
+      "id": "657698394862718_1789561293173799",
+      "date": "2026-12-24",
+      "type": "Foto",
+      "caption": "🎄 ¡Feliz Navidad, Ferrexperto!\n\nDetrás de cada casa que se levanta en el norte hay una ferretería que abrió temprano, aconsejó bien y cumplió con su cliente. Gracias por ser una de ellas.\n\nHoy te toca disfrutar en familia de lo que construyes con tanto esfuerzo todo el año. En 2027 seguiremos a tu lado para que tu negocio no pare de crecer.\n\n¡Felices fiestas te desea la familia Pacasmayo! 🧱✨",
+      "permalink": "https://www.facebook.com/1712999594163303/posts/1789561293173799",
+      "image": null,
+      "isVideo": false,
+      "metrics": {
+        "views": 47,
+        "viewers": 31,
+        "reach": null,
+        "interactions": 4,
+        "reactions": 4,
+        "comments": 0,
+        "shares": null,
+        "totalClicks": 2,
+        "linkClicks": null,
+        "otherClicks": null,
+        "photoClicks": 2,
+        "secondsViewed": null,
+        "averageSecondsViewed": null,
+        "threeSecondViews": null,
+        "oneMinuteViews": null,
+        "threeSecondViewers": null,
+        "oneMinuteViewers": null,
+        "duration": null
+      },
+      "month": "2026-12"
+    },
     {
       "id": "657698394862718_1515145397197797",
       "date": "2026-12-07",
@@ -182,7 +219,7 @@
       "image": null,
       "isVideo": true,
       "metrics": {
-        "views": 433,
+        "views": 434,
         "viewers": null,
         "reach": null,
         "interactions": 801,
@@ -193,9 +230,9 @@
         "linkClicks": 2,
         "otherClicks": 80,
         "photoClicks": null,
-        "secondsViewed": 199693,
-        "averageSecondsViewed": 299,
-        "threeSecondViews": 433,
+        "secondsViewed": 199702,
+        "averageSecondsViewed": 298,
+        "threeSecondViews": 434,
         "oneMinuteViews": null,
         "threeSecondViewers": null,
         "oneMinuteViewers": null,
