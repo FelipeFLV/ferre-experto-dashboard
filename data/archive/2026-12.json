@@ -2,8 +2,8 @@
   "month": "2026-12",
   "since": "2026-12-01",
   "until": "2026-12-31",
-  "cutoff": "2026-12-27",
-  "fetched_at": "2026-12-27T13:17:28-05:00",
+  "cutoff": "2026-12-28",
+  "fetched_at": "2026-12-28T18:05:49-05:00",
   "page": {
     "id": "657698394862718",
     "name": "Ferre Experto Pacasmayo",
@@ -198,6 +198,13 @@
       "viewers": 15,
       "visits": 3,
       "follows": 0
+    },
+    {
+      "date": "2026-12-28",
+      "views": 5,
+      "viewers": 4,
+      "visits": 1,
+      "follows": 0
     }
   ],
   "posts": [
@@ -210,8 +217,8 @@
       "image": null,
       "isVideo": false,
       "metrics": {
-        "views": 180,
-        "viewers": 110,
+        "views": 181,
+        "viewers": 111,
         "reach": null,
         "interactions": 5,
         "reactions": 5,
@@ -251,8 +258,8 @@
         "linkClicks": 2,
         "otherClicks": 80,
         "photoClicks": null,
-        "secondsViewed": 199725,
-        "averageSecondsViewed": 296,
+        "secondsViewed": 199727,
+        "averageSecondsViewed": 295,
         "threeSecondViews": 437,
         "oneMinuteViews": null,
         "threeSecondViewers": null,
